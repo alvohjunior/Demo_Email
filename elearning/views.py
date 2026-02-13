@@ -14,7 +14,7 @@ def send_demo_email(request):
             '— Zetech E-Learning Support'
         ),
         from_email=settings.DEFAULT_FROM_EMAIL,
-        recipient_list=['friedrick.ochiengX@zetech.ac.ke'],  # replace with your teacher email
+        recipient_list=['friedrick.ochiengX@zetech.ac.ke'],  
         fail_silently=False,
     )
     return HttpResponse("Demo email sent successfully")
